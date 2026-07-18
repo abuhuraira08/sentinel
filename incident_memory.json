@@ -1,0 +1,115 @@
+[
+    {
+        "report": "Sentinel SOC Automated Incident Report",
+        "total_alerts": 8,
+        "critical_systems": [],
+        "alerts": [
+            {
+                "alert_id": "ALERT-srv-002",
+                "server_id": "srv-002",
+                "hostname": "web-frontend-02",
+                "priority": "CRITICAL",
+                "assigned_team": "Incident Response Team",
+                "status": "OPEN",
+                "recommended_actions": [
+                    "Analyze application logs",
+                    "Check affected services and dependencies"
+                ]
+            },
+            {
+                "alert_id": "ALERT-srv-003",
+                "server_id": "srv-003",
+                "hostname": "api-gateway-01",
+                "priority": "CRITICAL",
+                "assigned_team": "Incident Response Team",
+                "status": "OPEN",
+                "recommended_actions": [
+                    "Check running processes consuming CPU",
+                    "Review recent deployments and heavy queries",
+                    "Check memory consuming services",
+                    "Investigate possible memory leaks",
+                    "Analyze application logs",
+                    "Check affected services and dependencies"
+                ]
+            },
+            {
+                "alert_id": "ALERT-srv-004",
+                "server_id": "srv-004",
+                "hostname": "api-gateway-02",
+                "priority": "CRITICAL",
+                "assigned_team": "Incident Response Team",
+                "status": "OPEN",
+                "recommended_actions": [
+                    "Analyze application logs",
+                    "Check affected services and dependencies"
+                ]
+            },
+            {
+                "alert_id": "ALERT-srv-005",
+                "server_id": "srv-005",
+                "hostname": "db-primary-01",
+                "priority": "CRITICAL",
+                "assigned_team": "Incident Response Team",
+                "status": "OPEN",
+                "recommended_actions": [
+                    "Check running processes consuming CPU",
+                    "Review recent deployments and heavy queries",
+                    "Check memory consuming services",
+                    "Investigate possible memory leaks",
+                    "Analyze application logs",
+                    "Check affected services and dependencies"
+                ]
+            },
+            {
+                "alert_id": "ALERT-srv-006",
+                "server_id": "srv-006",
+                "hostname": "db-replica-01",
+                "priority": "CRITICAL",
+                "assigned_team": "Incident Response Team",
+                "status": "OPEN",
+                "recommended_actions": [
+                    "Analyze application logs",
+                    "Check affected services and dependencies"
+                ]
+            },
+            {
+                "alert_id": "ALERT-srv-007",
+                "server_id": "srv-007",
+                "hostname": "cache-redis-01",
+                "priority": "CRITICAL",
+                "assigned_team": "Incident Response Team",
+                "status": "OPEN",
+                "recommended_actions": [
+                    "Analyze application logs",
+                    "Check affected services and dependencies"
+                ]
+            },
+            {
+                "alert_id": "ALERT-srv-008",
+                "server_id": "srv-008",
+                "hostname": "worker-queue-01",
+                "priority": "CRITICAL",
+                "assigned_team": "Incident Response Team",
+                "status": "OPEN",
+                "recommended_actions": [
+                    "Check running processes consuming CPU",
+                    "Review recent deployments and heavy queries",
+                    "Analyze application logs",
+                    "Check affected services and dependencies"
+                ]
+            },
+            {
+                "alert_id": "ALERT-srv-009",
+                "server_id": "srv-009",
+                "hostname": "auth-service-01",
+                "priority": "CRITICAL",
+                "assigned_team": "Incident Response Team",
+                "status": "OPEN",
+                "recommended_actions": [
+                    "Analyze application logs",
+                    "Check affected services and dependencies"
+                ]
+            }
+        ]
+    }
+]

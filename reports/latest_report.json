@@ -1,0 +1,24 @@
+{
+    "report": "Sentinel SOC Automated Incident Report",
+    "total_alerts": 8,
+    "critical_systems": [
+        "srv-005",
+        "srv-008"
+    ],
+    "alerts": [
+        {
+            "alert_id": "ALERT-srv-005",
+            "server_id": "srv-005",
+            "hostname": "db-primary-01",
+            "priority": "CRITICAL",
+            "status": "OPEN"
+        },
+        {
+            "alert_id": "ALERT-srv-003",
+            "server_id": "srv-003",
+            "hostname": "api-gateway-01",
+            "priority": "WARNING",
+            "status": "OPEN"
+        }
+    ]
+}
